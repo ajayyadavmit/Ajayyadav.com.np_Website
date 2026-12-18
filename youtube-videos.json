@@ -1,8 +1,15 @@
 {
   "channelId": "UCMrQQHEJe9BBmCwq29rcLVg",
-  "updatedAt": "2026-12-18T12:52:56.225289+00:00",
+  "updatedAt": "2026-12-18T22:03:35.819011+00:00",
   "count": 13,
   "videos": [
+    {
+      "id": "45Bm6iQ1OAU",
+      "title": "Think Non-Linearly with Obsidian: Complete Beginner Overview",
+      "published": "2026-12-18T16:03:23+00:00",
+      "link": "https://www.youtube.com/watch?v=45Bm6iQ1OAU",
+      "thumbnail": "https://i.ytimg.com/vi/45Bm6iQ1OAU/hqdefault.jpg"
+    },
     {
       "id": "Awc1OgUZX2w",
       "title": "Goddess Kali Meditation",
@@ -86,13 +93,6 @@
       "published": "2025-08-09T03:28:12+00:00",
       "link": "https://www.youtube.com/watch?v=7EIWlunCsLw",
       "thumbnail": "https://i.ytimg.com/vi/7EIWlunCsLw/hqdefault.jpg"
-    },
-    {
-      "id": "bDrQzNZ9rSI",
-      "title": "vishnu mandir #shiva #vishnu",
-      "published": "2025-08-02T02:18:48+00:00",
-      "link": "https://www.youtube.com/watch?v=bDrQzNZ9rSI",
-      "thumbnail": "https://i.ytimg.com/vi/bDrQzNZ9rSI/hqdefault.jpg"
     }
   ]
 }
